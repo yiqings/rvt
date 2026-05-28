@@ -148,7 +148,7 @@ If you use RVTBench or this code in your research, please cite:
 
 ## License
 
-Please refer to the dataset license on [Zenodo](https://doi.org/10.5281/zenodo.19697191).
+This repository is licensed under [CC0 1.0 Universal (Public Domain Dedication)](./LICENSE). You can copy, modify, distribute, and perform the work, even for commercial purposes, all without asking permission. See the [LICENSE](./LICENSE) file for the full legal text.
 
 ## Acknowledgments
 
